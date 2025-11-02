@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fidelix</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- CABECERA -->
+  <header class="absolute inset-x-0 top-0 z-50">
+    <nav class="flex items-center justify-between p-6 lg:px-8" aria-label="Global">
+      <div class="flex lg:flex-1">
+        <a href="#" class="-m-1.5 p-1.5 flex items-center space-x-2">
+          <img src="/FIDELIX_HORIZONTAL_LOGO.svg" class="h-12 w-auto">
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- FONDO DECORATIVO -->
+  <div class="relative isolate px-6 pt-24 lg:px-8">
+    <div aria-hidden="true" class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
+      <div
+        class="relative left-[calc(50%-11rem)] aspect-[1155/678] w-[72rem] -translate-x-1/2 rotate-[30deg]
+        bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[90rem]"
+        style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 
+        80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 
+        27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)">
+      </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="mx-auto max-w-3xl bg-white shadow-xl rounded-3xl p-10 mt-20 mb-10 space-y-10">
+      <header class="text-center">
+        <h1 class="text-4xl font-bold text-indigo-900 mb-2" style="font-family: 'Heiti SC', sans-serif;">
+  ¡Bienvenido a Fidelix!</h1>
+        <h2 class="text-1xl font-light text-indigo-10 mb-2" style="font-family: 'Heiti SC', sans-serif;">Aquí, cada logro tuyo cuenta. Y se celebra.</h2>
+      </header>
+
+      <!-- FORMULARIO -->
+      <section class="text-center">
+        <h2 class="text-2xl font-semibold text-indigo-900 mb-4" style="font-family: 'Heiti SC', sans-serif;">Iniciar sesión</h2>
+        <div class="">
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <ul>
+        {% for m in messages %}
+          <li>{{ m }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endwith %}
+      </div>
+      <form method="post" class="flex flex-col items-center space-y-4">
+    <div class="w-full max-w-sm">
+    <label class="block text-left text-gray-700 font-medium mb-1" style="font-family: 'Heiti SC', sans-serif;">Usuario: <input type="text" name="username" required class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" ></label><br>
+    </div>
+
+    <div class="w-full max-w-sm">
+    <label class="block text-left text-gray-700 font-medium mb-1" style="font-family: 'Heiti SC', sans-serif;">Contraseña: <input class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" type="password" name="password" required></label></div><br>
+
+    <button type="submit" class="bg-yellow-500 hover:bg-indigo-900 text-white font-semibold px-6 py-2 rounded-xl transition" style="font-family: 'Heiti SC', sans-serif;">Entrar</button>
+  </form>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-indigo-900 mb-3" style="font-family: 'Heiti SC', sans-serif;">¿Qué es este programa?</h2>
+        <p class="text-gray-700 leading-relaxed" style="font-family: 'Heiti SC', sans-serif;">
+          Es nuestro sistema de fidelización interna. Cada vez que alcanzás una meta, superás un desafío o contribuís con tu talento,
+          sumás puntos, reconocimientos y experiencias que te motivan a seguir creciendo.
+          Porque tu trabajo no pasa desapercibido. Y tu impacto merece ser celebrado.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-indigo-900 mb-3" style="font-family: 'Heiti SC', sans-serif;">¿Qué podés ganar?</h2>
+        <ul class="list-disc list-inside space-y-1 text-gray-700" style="font-family: 'Heiti SC', sans-serif;">
+          <li>Día libre adicional</li>
+          <li>Mención destacada + kits sorpresa</li>
+          <li>Cursos de capacitación adicionales</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-indigo-900 mb-3" style="font-family: 'Heiti SC', sans-serif;">¿Cómo funciona?</h2>
+        <ol class="list-decimal list-inside space-y-1 text-gray-700" style="font-family: 'Heiti SC', sans-serif;">
+          <li>Definí tus metas y valores</li>
+          <li>Premiá cada logro con impacto</li>
+          <li>Observá cómo crece el compromiso</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-indigo-900 mb-3" style="font-family: 'Heiti SC', sans-serif;">¿Por qué lo hacemos?</h2>
+        <p class="text-gray-700 leading-relaxed" style="font-family: 'Heiti SC', sans-serif;">
+          Porque queremos que te sientas parte de algo más grande.  
+          Porque tu esfuerzo construye esta empresa todos los días.  
+          Porque cuando vos crecés, todos crecemos.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="text-center text-sm text-gray-500 pb-8" style= "font-family: 'Heiti SC', sans-serif;">
+    © 2025 FIDELIX. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
